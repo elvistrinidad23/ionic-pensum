@@ -1,0 +1,32 @@
+{
+  "name": "ionic-pensum-om",
+  "version": "1.0.0",
+  "description": "Pensum Ingeniería en Sistemas y Computación — O&M",
+  "scripts": {
+    "start": "ng serve --project=app",
+    "build": "ng build --project=app",
+    "ionic:serve": "ng serve --project=app",
+    "ionic:build": "ng build --project=app --configuration production"
+  },
+  "dependencies": {
+    "@angular/common": "^17.0.0",
+    "@angular/compiler": "^17.0.0",
+    "@angular/core": "^17.0.0",
+    "@angular/forms": "^17.0.0",
+    "@angular/platform-browser": "^17.0.0",
+    "@angular/platform-browser-dynamic": "^17.0.0",
+    "@angular/router": "^17.0.0",
+    "@ionic/angular": "^7.0.0",
+    "ionicons": "^7.0.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.6.0",
+    "zone.js": "~0.14.0"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^17.0.0",
+    "@angular/cli": "^17.0.0",
+    "@angular/compiler-cli": "^17.0.0",
+    "@ionic/cli": "^7.0.0",
+    "typescript": "~5.2.0"
+  }
+}

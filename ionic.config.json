@@ -1,0 +1,6 @@
+{
+  "name": "ionic-pensum-om",
+  "integrations": {},
+  "type": "angular-standalone",
+  "defaultProject": "app"
+}

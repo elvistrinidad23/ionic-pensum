@@ -1,0 +1,69 @@
+:root {
+  --ion-color-primary: #1a3a6e;
+  --ion-color-primary-rgb: 26,58,110;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255,255,255;
+  --ion-color-primary-shade: #172f58;
+  --ion-color-primary-tint: #2e4e82;
+
+  --ion-color-secondary: #2e75b6;
+  --ion-color-secondary-rgb: 46,117,182;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-shade: #2563a0;
+  --ion-color-secondary-tint: #4287c4;
+
+  --ion-color-tertiary: #e8a020;
+  --ion-color-tertiary-rgb: 232,160,32;
+  --ion-color-tertiary-contrast: #000000;
+  --ion-color-tertiary-shade: #cc8e1c;
+  --ion-color-tertiary-tint: #eeac36;
+
+  --ion-color-success: #2dd36f;
+  --ion-color-success-rgb: 45,211,111;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-shade: #28ba62;
+  --ion-color-success-tint: #42d77d;
+
+  --ion-color-warning: #ffc409;
+  --ion-color-warning-rgb: 255,196,9;
+  --ion-color-warning-contrast: #000000;
+  --ion-color-warning-shade: #e0ac08;
+  --ion-color-warning-tint: #ffca22;
+
+  --ion-color-danger: #eb445a;
+  --ion-color-danger-rgb: 235,68,90;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-shade: #cf3c4f;
+  --ion-color-danger-tint: #ed576b;
+
+  --ion-color-dark: #1a3a6e;
+  --ion-color-medium: #92949c;
+  --ion-color-light: #f4f5f8;
+
+  --cuatri-1: #1a3a6e;
+  --cuatri-2: #155a8a;
+  --cuatri-3: #1a6e5a;
+  --cuatri-4: #6e3a1a;
+  --cuatri-5: #5a1a6e;
+  --cuatri-6: #1a5a6e;
+  --cuatri-7: #6e5a1a;
+  --cuatri-8: #2d6e1a;
+  --cuatri-9: #6e1a3a;
+  --cuatri-10: #1a3a6e;
+  --cuatri-11: #3a1a6e;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    --ion-background-color: #0f1f3d;
+    --ion-background-color-rgb: 15,31,61;
+    --ion-text-color: #e8edf5;
+    --ion-text-color-rgb: 232,237,245;
+    --ion-item-background: #162040;
+    --ion-toolbar-background: #0f1f3d;
+    --ion-card-background: #162040;
+    --ion-color-primary: #4a7cc7;
+    --ion-color-primary-shade: #3a6ab5;
+    --ion-color-primary-tint: #5e8ed1;
+  }
+}
